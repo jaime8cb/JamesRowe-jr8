@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://jaime8cb.github.io/JamesRowwe/sitemap.xml
